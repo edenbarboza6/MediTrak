@@ -1,0 +1,9 @@
+{
+  "name": "backend-monorepo-root",
+  "version": "1.0.0",
+  "description": "Indicador para que Railway detecte Node.js",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
